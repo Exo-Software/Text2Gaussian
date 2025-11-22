@@ -1,0 +1,9 @@
+{
+  "last_updated": "2025-11-23T18:32:28.949862",
+  "total_prompts": 201,
+  "successful": 109,
+  "failed": 2,
+  "skipped": 20,
+  "model": "flash",
+  "generate_masks": true
+}

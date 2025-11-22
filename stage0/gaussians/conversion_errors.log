@@ -1,0 +1,40 @@
+[2025-11-23T17:13:44.811763] Index 0 (001_Scandinavian_minimal_brushed_copper_matt): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:13:48.638359] Index 1 (002_Industrial_rustic_cast_iron_weathered_bl): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:13:51.736398] Index 2 (003_Mid-century_modern_glazed_ceramic_burnt): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:13:54.997093] Index 3 (004_Art_deco_polished_chrome_geometric_coffe): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:13:57.783007] Index 4 (005_Japanese_minimalist_bamboo_natural_honey): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:14:00.964906] Index 5 (006_Farmhouse_style_galvanized_steel_distres): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:06.329919] Index 0 (001_Scandinavian_minimal_brushed_copper_matt): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:09.808715] Index 1 (002_Industrial_rustic_cast_iron_weathered_bl): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:12.872853] Index 2 (003_Mid-century_modern_glazed_ceramic_burnt): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:15.957289] Index 3 (004_Art_deco_polished_chrome_geometric_coffe): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:18.740398] Index 4 (005_Japanese_minimalist_bamboo_natural_honey): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:22.305618] Index 5 (006_Farmhouse_style_galvanized_steel_distres): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:25.828807] Index 6 (007_Victorian_ornate_pressed_glass_amethyst): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:29.369616] Index 7 (008_Bohemian_eclectic_hand-hammered_brass_pa): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:32.338784] Index 8 (009_Contemporary_sleek_matte_black_silicone): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:35.821613] Index 9 (010_Industrial_rustic_reclaimed_oak_aged_gra): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:38.994749] Index 10 (011_Mid-century_modern_walnut_warm_chocolate): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:16:41.706357] Index 11 (012_Scandinavian_minimal_white_oak_bleached): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:17:28.409098] Index 0 (001_Scandinavian_minimal_brushed_copper_matt): HTTP 500: {"detail":"Inference failed: max(): Expected reduction dim to be specified for input.numel() == 0. Specify the reduction dim with the 'dim' argument."}
+
+[2025-11-23T17:32:27.417564] Index 11 (012_Scandinavian_minimal_white_oak_bleached): Unexpected error: ('Connection broken: IncompleteRead(17104736 bytes read, 7984960 more expected)', IncompleteRead(17104736 bytes read, 7984960 more expected))
+

@@ -1,0 +1,27 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+
+# Credentials
+*credentials*
+*.env
+
+# Large files - download at runtime
+sam-3d-objects/checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# IDE
+.vscode
+.idea
+
+# Logs
+*.log

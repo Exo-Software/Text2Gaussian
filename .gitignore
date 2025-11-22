@@ -1,0 +1,105 @@
+# Credentials and API Keys
+*.env
+.env
+.env.*
+!.env.example
+aws-credentials.txt
+ecr-credentials.txt
+*credentials*.txt
+*secrets*.txt
+*.pem
+*.key
+
+# Generated 3D files
+*.ply
+*.glb
+*.gltf
+*.obj
+
+# Output directories
+output/
+gaussians/
+stage0/output/
+stage0/gaussians/
+stage1/output/
+sam-3d-objects/notebook/gaussians/
+sam-3d-objects/notebook/meshes/
+sam-3d-objects/notebook/images/
+
+# Test files
+test_*.jpg
+test_*.png
+test_*.ply
+test_*.glb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv
+venv/
+ENV/
+env/
+.virtualenv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Build artifacts
+*.zip
+text2gaussian-source.zip
+
+# Model checkpoints (large files)
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+!sam-3d-objects/checkpoints/.gitignore
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pt
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# AWS/Docker specific
+.dockerignore
+codebuild-*.json
+buildspec-local.yml

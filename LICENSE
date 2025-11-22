@@ -1,0 +1,49 @@
+MIT License
+
+Copyright (c) 2024 Text2Gaussian Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+THIRD-PARTY LICENSES
+
+This project uses the following third-party components:
+
+1. SAM 3D Objects by Meta Research
+   - Repository: https://github.com/facebookresearch/sam-3d-objects
+   - License: SAM License
+   - Please review their license terms at:
+     https://github.com/facebookresearch/sam-3d-objects/blob/main/LICENSE
+
+2. Gemini API by Google
+   - Documentation: https://ai.google.dev/gemini-api/docs
+   - Terms of Service: https://ai.google.dev/gemini-api/terms
+   - Usage Policies: https://ai.google.dev/gemini-api/docs/usage-policies
+
+3. Three.js
+   - Repository: https://github.com/mrdoob/three.js
+   - License: MIT License
+
+4. Gaussian Splats 3D
+   - Repository: https://github.com/mkkellogg/GaussianSplats3D
+   - License: MIT License
+
+All third-party libraries maintain their respective licenses. Please review
+each component's license terms for compliance requirements.
